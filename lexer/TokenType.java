@@ -1,0 +1,16 @@
+package com.miniql.lexer;
+
+public enum TokenType {
+    // SQL 关键字
+    CREATE, TABLE, INSERT, INTO, VALUES, SELECT, FROM, WHERE, DELETE, UPDATE, SET, PRIMARY, KEY, QUIT, EXIT, AND, OR,
+    INT, VARCHAR, CHAR, DATE,
+
+    // 符号和操作符
+    COMMA, SEMICOLON, LPAREN, RPAREN, STAR,
+    EQ, NE, LT, GT, LE, GE,
+    PLUS, MINUS, TIMES, DIVIDE,
+
+    // 字面量和标识符
+    IDENTIFIER, INTEGER_LITERAL, STRING_LITERAL,
+    EOF, ILLEGAL
+}
